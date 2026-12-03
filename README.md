@@ -12,11 +12,13 @@
 
 - 📝 I regularly write Article on [https://blog.syscloudmyanmar.com/](https://blog.syscloudmyanmar.com/)
 
-- 📫 How to reach me [https://facebook.com/Mr47M](https://facebook.com/Mr47M)
+- 📫 How to reach me on Facebook [https://facebook.com/Mr47M](https://facebook.com/Mr47M)
+
+- 📫 How to reach me on Email [aungthumyint@syscloudmyanmar.com](mailto:aungthumyint@syscloudmyanmar.com)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://fb.com/mr47m" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mr47m" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/itknowledgesharing" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="itknowledgesharing" height="30" width="40" /></a>
-<a href="https://discord.com/users/AungThuMyint#3035" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.com/users/AungThuMyint#3035" height="30" width="40" /></a>
+<a href="https://facebook.com/Mr47M" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Aung Thu Myint" height="30" width="40" /></a>
+<a href="https://youtube.com/@SysCloudMyanmar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="SysCloudMyanmar" height="30" width="40" /></a>
+<a href="https://discord.com/users/AungThuMyint#3035" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Aung Thu Myint" height="30" width="40" /></a>
 </p>
